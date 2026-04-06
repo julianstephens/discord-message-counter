@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env*
+!.env.example
+
+terraform.tfstate
+.terraform
